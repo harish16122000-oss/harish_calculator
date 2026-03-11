@@ -1,0 +1,48 @@
+.a1{
+    margin-left: 25px;
+    font-size: 20px;
+    width: 50px;
+    /* height: 50px; */
+    border-radius: 50px;
+    font-weight: 900;
+    background-color: burlywood;
+}
+.a2{
+    margin-right: 20px;
+    background-color: bisque;
+    
+}
+input{
+    width: 300px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+}
+.a3{
+    background: rgb(241, 200, 123);
+}
+.a4{
+    background: linear-gradient(rgb(206, 144, 28), rgb(250, 221, 92));
+}
+.a5{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.a6{
+    height: 390px;
+    
+     border-radius: 30px;
+      background-color: rgb(236, 230, 191);
+}
+@media screen and (min-width: 1300px) {
+    
+
+.a6{
+    height: 390px;
+    width: 23%;
+     border-radius: 30px;
+      background-color: rgb(236, 230, 191);
+}
+}
